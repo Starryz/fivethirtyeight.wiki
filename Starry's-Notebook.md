@@ -1,0 +1,30 @@
+# Week 1: getting started - the first dataset 
+`cabinet_turnover`
+
+# Week 2: 4 more 
+`august_senate_polls`
+
+`endorsements`
+
+`forecast_results_2018`
+
+`governor_national_forecast` & `governor_state_forecast`
+
+## issues & meeting notes  
+### empty columns 
+* if 2 datasets w/ same column names, make them possible to facet
+* add `@note` on not meaningful & empty columns 
+### vague column meanings 
+* create an issue in Git, ask author
+* if no reply, mark as "unconfirmed" (e.g. "margin" variable)
+* + `issue` @bert's repo 
+### download csv? 
+* for datasets w/o raw csv file: don't download, read csv from link 
+### test on rachel & elaine
+* first version of instruction 
+* @late july, early august, watch them do it
+* RMD - HTML, install packages 
+* current ver: v.0.4.0
+
+
+## Week 3: 
