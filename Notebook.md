@@ -5,6 +5,9 @@
 ### new datasets: 
 `house_district_forecast.csv` & `house_national_forecast.csv`
 
+### new issues
+* `?dataset` does not respond
+
 # Week 2: 4 more 
 `august_senate_polls`
 
