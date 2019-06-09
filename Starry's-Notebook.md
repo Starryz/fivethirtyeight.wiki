@@ -1,5 +1,9 @@
-# Week 1: getting started - the first dataset 
-`cabinet_turnover`
+# Week 3
+
+## update
+### issues resolved
+### new datasets: 
+`house_district_forecast.csv` & `house_national_forecast.csv`
 
 # Week 2: 4 more 
 `august_senate_polls`
@@ -26,10 +30,5 @@
 * `RMD` - `HTML`, install packages 
 * current ver: `v.0.4.0`
 
-
-# Week 3
-
-## update
-### issues resolved
-### new datasets: 
-`house_district_forecast.csv` & `house_national_forecast.csv`
+# Week 1: getting started - the first dataset 
+`cabinet_turnover`
