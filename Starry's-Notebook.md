@@ -23,8 +23,13 @@
 ### test on rachel & elaine
 * first version of instruction 
 * @late july, early august, watch them do it
-* RMD - HTML, install packages 
-* current ver: v.0.4.0
+* `RMD` - `HTML`, install packages 
+* current ver: `v.0.4.0`
 
 
-## Week 3: 
+# Week 3
+
+## update
+### issues resolved
+### new datasets: 
+`house_district_forecast.csv` & `house_national_forecast.csv`
