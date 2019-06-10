@@ -1,7 +1,9 @@
 # Week 3
 
 ## update
-### issues resolved
+### week 2 issues resolved
+* wrote [issue](https://github.com/fivethirtyeight/data/issues/229) to inquire the meaning of `margin` in `governor_national_forecast` dataset
+
 ### new datasets: 
 `house_district_forecast.csv` & `house_national_forecast.csv`
 
@@ -11,6 +13,7 @@
 
 ### new issues
 * `?dataset` does not respond
+* `mueller_approval_polls` unclear column: `population` (2 factors: `rv` & `a`) -- wrote [issue](https://github.com/fivethirtyeight/data/issues/230) in 538
 
 # Week 2: 4 more 
 `august_senate_polls`
