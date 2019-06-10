@@ -1,1 +1,1 @@
-For instructions on how to maintain & edit 538 package. 
+Draft - instruction for future work on 538 R package
