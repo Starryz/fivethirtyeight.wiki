@@ -5,11 +5,17 @@
 * wrote [issue](https://github.com/fivethirtyeight/data/issues/229) to inquire the meaning of `margin` in `governor_national_forecast` dataset
 
 ### new datasets: 
+* new datasets: 
+
 `house_district_forecast.csv` & `house_national_forecast.csv`
 
 `mueller_approval_polls`
 
 `ncaa_womens_basketball_tournament_history`
+
+`fivethirtyeight_partisan_lean_districts` & `fivethirtyeight_partisan_lean_states`
+
+* start writing instructions
 
 ### new issues
 * `?dataset` does not respond
