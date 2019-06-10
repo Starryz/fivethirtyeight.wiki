@@ -1,4 +1,4 @@
-# Week 3
+# Week 3: 4 more & start instructions
 
 ## update
 ### week 2 issues resolved
