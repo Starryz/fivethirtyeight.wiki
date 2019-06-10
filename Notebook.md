@@ -15,12 +15,12 @@
 
 `fivethirtyeight_partisan_lean_districts` & `fivethirtyeight_partisan_lean_states`
 
-* start writing instructions
+* start the **instructions file** [here](https://github.com/Starryz/fivethirtyeight/wiki/Instructions)
 
 ### new issues
 * _`?dataset` does not respond again!_
 * `mueller_approval_polls` unclear column: `population` (2 factors: `rv` & `a`) -- wrote [issue](https://github.com/fivethirtyeight/data/issues/230) in 538
-* I **really** don't understand the column means in `ncaa_womens_basketball_tournament_history`. GOSH. SPORTS. 
+* I **really** don't understand the column means in `ncaa_womens_basketball_tournament_history`. GOSH. SPORTS. NEED HELP. 
 
 # Week 2: 4 more 
 `august_senate_polls`
