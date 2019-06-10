@@ -1,35 +1,37 @@
-# Week 3: 4 more & start instructions
+# Week 3: datasets & issues & instructions
 
-## update
-### week 2 issues resolved
+## follow-ups
 * wrote [issue](https://github.com/fivethirtyeight/data/issues/229) to inquire the meaning of `margin` in `governor_national_forecast` dataset
 
-### new datasets: 
-* new datasets: 
+## updates
+### new datasets
 
-`house_district_forecast.csv` & `house_national_forecast.csv`
+* `house_district_forecast.csv` & `house_national_forecast.csv`
 
-`mueller_approval_polls`
+* `mueller_approval_polls`
 
-`ncaa_womens_basketball_tournament_history`
+* `ncaa_womens_basketball_tournament_history`
 
-`fivethirtyeight_partisan_lean_districts` & `fivethirtyeight_partisan_lean_states`
+### start the **instructions file** [here](https://github.com/Starryz/fivethirtyeight/wiki/Instructions)
 
-* start the **instructions file** [here](https://github.com/Starryz/fivethirtyeight/wiki/Instructions)
+* update soon! 
 
 ### new issues
 * _`?dataset` does not respond again!_
 * `mueller_approval_polls` unclear column: `population` (2 factors: `rv` & `a`) -- wrote [issue](https://github.com/fivethirtyeight/data/issues/230) in 538
 * I **really** don't understand the column means in `ncaa_womens_basketball_tournament_history`. GOSH. SPORTS. NEED HELP. 
 
+### current stage
+* PR, add my issues in bert's `issues`
+
 # Week 2: 4 more 
-`august_senate_polls`
+* `august_senate_polls`
 
-`endorsements`
+* `endorsements`
 
-`forecast_results_2018`
+* `forecast_results_2018`
 
-`governor_national_forecast` & `governor_state_forecast`
+* `governor_national_forecast` & `governor_state_forecast`
 
 ## issues & meeting notes  
 ### empty columns 
