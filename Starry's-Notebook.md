@@ -1,3 +1,6 @@
+# Week 4 & 5: ModernDive
+* Paused 538 with some issues to deal w/
+
 # Week 3: datasets & issues & instructions
 
 ## follow-ups
