@@ -1,5 +1,14 @@
+# Week 9: Back to wrapping up 538 + start writing a user guide 
+* Meeting: all datasets in 538 recorded, user guide MVP deliverable
+* Issues: 
+
+
+# Week 6 - 8: MD + chill 
+* Finished MD (forgot to update this page for 3 weeks, LOL) 
+* Albert took a vacation, I binge watched [Elementary](https://www.imdb.com/title/tt2191671/)
+ 
 # Week 4 & 5: ModernDive
-* Paused 538 with some issues to deal w/
+* Paused 538 with some issues to deal w/ MD
 
 # Week 3: datasets & issues & instructions
 
