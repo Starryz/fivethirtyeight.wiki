@@ -3,12 +3,12 @@
 * Download data from [Original 538 Data](https://github.com/fivethirtyeight/data)
 
 * Fork data from [Albert's repository for FiveThirtyEight](https://github.com/rudeboybert/fivethirtyeight/)
-(1)
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/1_fork.png)
 
 * Go to **your** forked repository, click the green `clone or download`, then click the circled  button to copy the URL of the repository
-(2,3)
-
-* Open `RStudio > File > New Project > Version Control > Git`, then paste the URL copied above to `Repository URL`, fill in the `Project directory name` (or have it automatically called `FiveThirtyEight`), and select the directory location under `Create project as subdirectory of`, then click `Create Project` (4) 
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/2_clone.png)
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/3_copy_url.png)
+* Open `RStudio > File > New Project > Version Control > Git`, then paste the URL copied above to `Repository URL`, fill in the `Project directory name` (or have it automatically called `FiveThirtyEight`), and select the directory location under `Create project as subdirectory of`, then click `Create Project` ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/4_git_repo.png) 
 
 ## Processing Data - an example
 
@@ -54,13 +54,13 @@ If you followed along, now you should have pasted this dataset's folder called `
 
 * process dataset 
 
-After reading, open the environment or type `View(august_senate_polls)` in Console to check out what the original dataset is like: (5) 
+After reading, open the environment or type `View(august_senate_polls)` in Console to check out what the original dataset is like: ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/5_first_look.png) 
 
 First, we notice that the format of this dataset is tidy. Great! So we don't need to change the strucutre of the dataset. 
 
 Then, we see that the names of columns are not consistent. To make the names clean, we can run the `clean_names()` function from `janitor` package to make the column names consistent 
 
-We will also take a look at the `class`es of each variable by running `str(august_senate_polls)` in Console: (6)
+We will also take a look at the `class`es of each variable by running `str(august_senate_polls)` in Console: ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/6_str.png)
 
 Here, as we can see, some `class`es of the variables are not quite right. For example, `state` represents the state of the poll, and there are only a certain number of states. So it makes more sense to transform `state` into a `factor`, instead of keeping it as `chr` as R read it by default. We can do the same changes to some other variables, such as `senate_class` because it only has 3 levels. 
 
@@ -84,7 +84,7 @@ In summary, to get the MVP for "taming" a dataset which is by default *tidy*, we
 
 Finally, we run `usethis::use_data(august_senate_polls, overwrite = TRUE)` to to read the `data/*.rda` files
 
-So the entire code chunk for processing this dataset looks like: (7)
+So the entire code chunk for processing this dataset looks like: ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/7_pros_code.png)
 
 Once you finished processing one dataset, don't forget to run the code! 
 
@@ -93,7 +93,8 @@ Once you finished processing one dataset, don't forget to run the code!
 After processing one dataset and make sure it is in a beginner-friendly format, we can then write some documentation for users when they look up this dataset by the `?dataset` command (e.g. `? august_senate_polls`). Here, we keep using `august_senate_polls` as an example. 
 
 * A closer look into the dataset 
-To write up the documentation, first, let's get some understanding of this dataset. In the folder where we got the csv file of the dataset, there should also be a `README.md`. Let's see if it helps us to document this dataset. (89)
+To write up the documentation, first, let's get some understanding of this dataset. In the folder where we got the csv file of the dataset, there should also be a `README.md`. Let's see if it helps us to document this dataset. ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/8_readme.png)
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/9_info.png)
 
 OK, This gives us some basic background knowledge of this dataset: the article it came from and its link; what every row stands for, etc. Sometimes, (if the author is nice enough), there will be a data dictionary where there is explantion of what each column stands for. However, most of the times there is not. But we need to create a dictionary of each column for our beginner-level users, so they can have a clearer picture of what they are looking at, right? 
 
@@ -101,7 +102,10 @@ OK, This gives us some basic background knowledge of this dataset: the article i
 
 To start the documentation, go to a new directory `fivethirtyeith > R` and create a new `R Script` called `data_yourname.R` (e.g. `data_starry.R`)
 
-To make things easier, I will just show the code I have for creating the documentation of `august_senate_polls` and what it ends up looking like. This should be reasonable self-explanable. You are more than welcome to copy and paste my code and change the corresponding content for your own dataset. (10-11b)
+To make things easier, I will just show the code I have for creating the documentation of `august_senate_polls` and what it ends up looking like. This should be reasonable self-explanable. You are more than welcome to copy and paste my code and change the corresponding content for your own dataset. 
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/10_doc_code.png)
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/11a_doc.png)
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/11b_doc.png)
 
 Some key points: 
 
@@ -119,7 +123,9 @@ Some key points:
 
 Save your changes in all R files. 
 
-* Then, In the upper right side of RStudio, under `Build`, click on `Install and Restart` (12). Wait for the install to finish - this may take a little while. 
+* Then, In the upper right side of RStudio, under `Build`, click on `Install and Restart`.
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/12_build.png)
+Wait for the install to finish - this may take a little while. 
 
 * To **check** if the documentation worked: try `?dataset` (your newly-documented dataset) and see if the documentation you just wrote shows up, and if there are anything in terms of content and format in the documentation that you want to change. 
 
