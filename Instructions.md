@@ -1,6 +1,4 @@
-## Loading Data 
-
-* Download data from [Original 538 Data](https://github.com/fivethirtyeight/data)
+## "Forking" and "cloning" your own copy of repository
 
 * Fork data from [Albert's repository for FiveThirtyEight](https://github.com/rudeboybert/fivethirtyeight/)
 ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/1_fork.png)
@@ -12,6 +10,7 @@
 
 ## Processing Data - an example
 
+* ~~Download data from [Original 538 Data](https://github.com/fivethirtyeight/data)~~ Download this example .csv file.
 * After knowing which dataset to process (?), copy the original dataset folder from `data-master` folder, and paste to `fivethirtyeight > data-raw`
 
 * Under the current directory, open a new `R Script` and name it `process_data_set_yourname.R` (e.g. `process_data_set_starry.R`) and **put it in the `R/` folder**, and load the following packages at the beginning of the script (remember to run them!): 
