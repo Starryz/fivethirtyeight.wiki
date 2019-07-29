@@ -68,12 +68,12 @@ In summary, to get the MVP for "taming" a dataset which is by default *tidy*, we
 
 ```
 august_senate_polls <- read_csv("data-raw/august-senate-polls/august_senate_polls.csv") %>%
-clean_names() %>%
-mutate(
-cycle = as.numeric(cycle),
-state = as.factor(state),
-senate_class = as.factor(senate_class)
-)
+  clean_names() %>%
+  mutate(
+    cycle = as.numeric(cycle),
+    state = as.factor(state),
+    senate_class = as.factor(senate_class)
+  )
 ```
 
 Finally, we run `usethis::use_data(august_senate_polls, overwrite = TRUE)` to to read the `data/*.rda` files
