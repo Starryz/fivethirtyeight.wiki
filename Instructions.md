@@ -16,15 +16,13 @@
 
 * Under the current directory, open a new `R Script` and name it `process_data_set_yourname.R` (e.g. `process_data_set_starry.R`) and load the following packages at the beginning of the script (remember to run them!): 
 
-`library(tidyverse)`
-
-`library(stringr)`
-
-`library(lubridate)`
-
-`library(janitor)`
-
-`library(usethis)`
+```
+library(tidyverse)
+library(stringr)
+library(lubridate)
+library(janitor)
+library(usethis)
+```
 
 ### Read dataset and "tame" dataset 
 
