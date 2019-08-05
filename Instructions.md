@@ -1,5 +1,26 @@
 ## "Forking" and "cloning" your own copy of repository
 
+* Setting GitHub username and email globally on your computer:
+
+1) Open your terminal. Here's how: 
+
+[How do I open terminal in windows?](https://www.quora.com/How-do-I-open-terminal-in-windows)
+
+[How to use the Terminal command line in macOS](https://macpaw.com/how-to/use-terminal-on-mac)
+
+2) In your terminal, copy each line and change the **Github username** and **Github registering email** to your own info **without the quotation marks**, and hit `Enter` to run (**run one line at a time**):
+```
+$ git config --global user.name "Mona Lisa"
+* git config --global user.email "email@example.com"
+```
+
+For example, I would type and run the following:
+```
+$ git config --global user.name Starryz
+* git config --global user.email zhouyujiaa@gmail.com
+```
+
+
 * Fork data from [Albert's repository for FiveThirtyEight](https://github.com/rudeboybert/fivethirtyeight/)
 ![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/1_fork.png)
 
@@ -108,7 +129,6 @@ Some key points:
 - Then, explain the format the dataset: "A data frame with X rows representing Y, and Z variables"
 - Describe the meaning of each item. Here, most items should be easy to understand, such as start_date, state, etc. Some may be a little confusing. It would help to read the article and see how the data is used, or if the author made a notation in the article, to check out the numbers and words behind those columns to make an assumption, etc. You can also go to the original 538 respository and post an `issue` to inquire the meaing of a certain column in a certain dataset. 
 - Afterwards, include any source and their links mentioned in the article. For example, here in the article the author made a notation on using "Emerson College’s poll of registered voters" and its link, so we included them in the documentation for the users to have an easy access. 
-- Other issues to add
 - Finally, when you finish documentation, start a *new line* (without the default '#'' at the beginning) and write `"dataset"` (e.g. `"august_senate_poll"`). This is necessary to make sure the `?dataset` command gets linked to this documentation. 
 
 ## Build the Package! 
@@ -122,6 +142,9 @@ Save your changes in all R files.
 Wait for the install to finish - this may take a little while. 
 
 * To **check** if the documentation worked: try `?dataset` (your newly-documented dataset) and see if the documentation you just wrote shows up, and if there are anything in terms of content and format in the documentation that you want to change. 
+
+![](https://github.com/Starryz/fivethirtyeight/blob/master/images%20for%20guide/13_roxygen.png)
+(Screenshot from: [Object documentation](http://r-pkgs.had.co.nz/man.html#man-workflow-2))
 
 * Then, run `Check` right next to the `Install and Restart` button as shown in the above graph. Fix the errors from the `Check`'s result, if there is any. 
 
